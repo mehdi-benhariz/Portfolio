@@ -9,6 +9,7 @@ import About from "./sections/About";
 import Experience from "./sections/Experience";
 import Education from "./sections/Education";
 import Projects from "./sections/Projects";
+import Offer from "./sections/Offer";
 import Contact from "./sections/Contact";
 
 const App = () => {
@@ -91,6 +92,8 @@ const App = () => {
           <Education />
           <hr className="cine-divider" />
           <Projects />
+          <hr className="cine-divider" />
+          <Offer />
           <Contact />
         </main>
       </div>

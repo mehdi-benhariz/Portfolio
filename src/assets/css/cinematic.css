@@ -1378,6 +1378,110 @@ a {
 
 /* ---------- Contact / footer ---------- */
 
+/* ---------- Offer / sales CTA (audit landing) ---------- */
+
+.offer-card {
+  padding: clamp(2rem, 5vw, 3.5rem);
+}
+
+.offer-card-inner {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 900px) {
+  .offer-card-inner {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: var(--space-10);
+  }
+
+  .offer-copy {
+    max-width: 40rem;
+  }
+
+  .offer-ctas {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 15rem;
+  }
+}
+
+.offer-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.offer-lead {
+  margin: 0;
+  max-width: 52ch;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.65;
+  font-size: 1.02rem;
+}
+
+.offer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offer-meta li {
+  padding: 0.35rem 0.85rem;
+  border-radius: 980px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(3, 105, 161, 0.22);
+  border: 1px solid rgba(107, 155, 255, 0.35);
+}
+
+.offer-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.cine-btn-accent {
+  transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo),
+    background 0.3s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 980px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 0.85rem 1.8rem;
+  min-height: 44px;
+  border: none;
+  background: linear-gradient(135deg, #0c7ab8 0%, #0369a1 55%, #0f4c75 100%);
+  color: #fff;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset, 0 10px 28px rgba(3, 105, 161, 0.35);
+  text-decoration: none;
+}
+
+.cine-btn-accent:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.3) inset, 0 16px 36px rgba(3, 105, 161, 0.45);
+}
+
+.cine-btn-accent:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.cine-btn-accent:focus-visible {
+  outline: 2px solid rgba(155, 184, 255, 0.9);
+  outline-offset: 3px;
+}
+
 .contact-card {
   padding: var(--space-16) var(--space-8);
   text-align: center;

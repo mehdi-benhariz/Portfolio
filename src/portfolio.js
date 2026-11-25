@@ -35,6 +35,11 @@ export const openSource = {
 
 export const contact = {};
 
+export const auditOffer = {
+  url: "https://audit.mehdibenhariz.dev/",
+  pdf: "https://audit.mehdibenhariz.dev/AI-Engineering-Team-Audit.pdf",
+};
+
 export const socialLinks = {
   meduim: "https://medium.com/@benharizmehdi20",
   blogger: "https://blogging--it.blogspot.com/",

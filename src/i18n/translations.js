@@ -7,6 +7,7 @@ export const translations = {
       experience: "Experience",
       education: "Education",
       projects: "Projects",
+      offer: "Team audit",
       contact: "Contact",
       resume: "Resume",
     },
@@ -59,6 +60,16 @@ export const translations = {
       live: "Live",
       code: "Code",
     },
+    offer: {
+      eyebrow: "For engineering leaders",
+      title: "AI Engineering Team Audit",
+      lead:
+        "Fixed-scope review for EU product teams already using AI coding tools. Interviews, readout deck, and top 5 fixes in priority order.",
+      meta: ["Fixed scope", "7 calendar days", "Remote · EU hours"],
+      metaLabel: "Offer details",
+      ctaPrimary: "View the audit offer",
+      ctaPdf: "Download overview (PDF)",
+    },
     contact: {
       eyebrow: "Get in touch",
       title: "Need a backend, DevOps, or AI engineer who delivers? Let's talk.",
@@ -74,6 +85,7 @@ export const translations = {
       experience: "Expérience",
       education: "Formation",
       projects: "Projets",
+      offer: "Audit équipe",
       contact: "Contact",
       resume: "CV",
     },
@@ -126,6 +138,16 @@ export const translations = {
       live: "Démo",
       code: "Code",
     },
+    offer: {
+      eyebrow: "Pour les responsables engineering",
+      title: "AI Engineering Team Audit",
+      lead:
+        "Revue à périmètre fixe pour les équipes produit en UE qui utilisent déjà des outils de code IA. Interviews, deck de restitution et top 5 correctifs priorisés.",
+      meta: ["Périmètre fixe", "7 jours calendaires", "À distance · heures UE"],
+      metaLabel: "Détails de l'offre",
+      ctaPrimary: "Voir l'offre d'audit",
+      ctaPdf: "Télécharger l'aperçu (PDF)",
+    },
     contact: {
       eyebrow: "Entrer en contact",
       title: "Besoin d'un ingénieur backend, DevOps ou IA qui livre ? Parlons-en.",
@@ -141,6 +163,7 @@ export const translations = {
       experience: "الخبرة",
       education: "التعليم",
       projects: "المشاريع",
+      offer: "تدقيق الفريق",
       contact: "تواصل",
       resume: "السيرة",
     },
@@ -192,6 +215,16 @@ export const translations = {
       lead: "مزيج من تطبيقات الإنتاج وبنية DevOps التحتية ومشاريع جانبية.",
       live: "مباشر",
       code: "الكود",
+    },
+    offer: {
+      eyebrow: "لقادة الهندسة",
+      title: "AI Engineering Team Audit",
+      lead:
+        "مراجعة بنطاق محدد لفرق المنتج في أوروبا التي تستخدم أدوات البرمجة بالذكاء الاصطناعي. مقابلات، عرض نتائج، وأهم 5 إجراءات بالترتيب.",
+      meta: ["نطاق محدد", "7 أيام تقويمية", "عن بُعد · ساعات أوروبا"],
+      metaLabel: "تفاصيل العرض",
+      ctaPrimary: "عرض تدقيق الفريق",
+      ctaPdf: "تحميل الملخص (PDF)",
     },
     contact: {
       eyebrow: "تواصل معي",

@@ -12,6 +12,7 @@ const Nav = () => {
     { label: t.nav.experience, href: "#experience" },
     { label: t.nav.education, href: "#education" },
     { label: t.nav.projects, href: "#projects" },
+    { label: t.nav.offer, href: "#offer" },
     { label: t.nav.contact, href: "#contact" },
   ];
 
