@@ -3,7 +3,7 @@ import { useGSAP } from "@gsap/react";
 import { gsap } from "../lib/gsap";
 import Reveal from "../components/Reveal";
 import SectionHead from "../components/SectionHead";
-import { skillsSection, SkillBars } from "../portfolio";
+import { skillsSection } from "../portfolio";
 import { useLanguage } from "../i18n/LanguageContext";
 
 const pointIcons = [
@@ -31,24 +31,6 @@ const About = () => {
       const mm = gsap.matchMedia();
 
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.utils.toArray(".prof-bar-fill").forEach((bar) => {
-          const target = bar.getAttribute("data-width") || "0";
-          gsap.fromTo(
-            bar,
-            { width: "0%" },
-            {
-              width: `${target}%`,
-              duration: 1.1,
-              ease: "expo.out",
-              scrollTrigger: {
-                trigger: bar,
-                start: "top 90%",
-                once: true,
-              },
-            }
-          );
-        });
-
         gsap.from(".tech-item", {
           autoAlpha: 0,
           y: 16,
@@ -64,11 +46,6 @@ const About = () => {
         });
       });
 
-      mm.add("(prefers-reduced-motion: reduce)", () => {
-        gsap.utils.toArray(".prof-bar-fill").forEach((bar) => {
-          bar.style.width = `${bar.getAttribute("data-width") || 0}%`;
-        });
-      });
     },
     { scope: ref }
   );
@@ -89,23 +66,6 @@ const About = () => {
               ))}
             </div>
 
-            <div className="prof-bars">
-              {SkillBars.map((bar) => (
-                <div key={bar.Stack}>
-                  <div className="prof-bar-label">
-                    <span>{bar.Stack}</span>
-                    <span>{bar.progressPercentage}%</span>
-                  </div>
-                  <div className="prof-bar-track">
-                    <div
-                      className="prof-bar-fill"
-                      data-width={bar.progressPercentage}
-                      style={{ width: 0 }}
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
           </Reveal>
 
           <Reveal delay={100}>

@@ -1,7 +1,7 @@
 import React from "react";
 import Reveal from "../components/Reveal";
 import SectionHead from "../components/SectionHead";
-import { projects } from "../portfolio";
+import { projects, workHighlights } from "../portfolio";
 import { useLanguage } from "../i18n/LanguageContext";
 
 const GithubIcon = () => (
@@ -18,8 +18,43 @@ const LinkIcon = () => (
   </svg>
 );
 
+function ProjectCard({ project, delay, t }) {
+  const thumb = project.preview || project.companylogo;
+
+  return (
+    <Reveal delay={delay}>
+      <article className="cine-glass cine-tilt cine-sheen project-card">
+        {thumb && (
+          <div className={`project-thumb ${project.companylogo ? "project-thumb--logo" : ""}`}>
+            <img src={thumb} alt={`${project.name} preview`} loading="lazy" />
+          </div>
+        )}
+        <div className="project-body">
+          {project.badge && <span className="project-badge">{project.badge}</span>}
+          <h3 className="project-name">{project.name}</h3>
+          <div className="project-links">
+            {project.link && (
+              <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
+                <LinkIcon />
+                {t.projects.live}
+              </a>
+            )}
+            {project.github && (
+              <a className="project-link" href={project.github} target="_blank" rel="noreferrer">
+                <GithubIcon />
+                {t.projects.code}
+              </a>
+            )}
+          </div>
+        </div>
+      </article>
+    </Reveal>
+  );
+}
+
 const Projects = () => {
   const { t } = useLanguage();
+  const all = [...workHighlights, ...projects];
 
   return (
     <section className="cine-section" id="projects">
@@ -27,33 +62,8 @@ const Projects = () => {
         <SectionHead eyebrow={t.projects.eyebrow} title={t.projects.title} lead={t.projects.lead} />
 
         <div className="projects-grid">
-          {projects.map((project, i) => (
-            <Reveal key={project.name} delay={(i % 3) * 100}>
-              <article className="cine-glass cine-tilt cine-sheen project-card">
-                {project.preview && (
-                  <div className="project-thumb">
-                    <img src={project.preview} alt={`${project.name} preview`} loading="lazy" />
-                  </div>
-                )}
-                <div className="project-body">
-                  <h3 className="project-name">{project.name}</h3>
-                  <div className="project-links">
-                    {project.link && (
-                      <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
-                        <LinkIcon />
-                        {t.projects.live}
-                      </a>
-                    )}
-                    {project.github && (
-                      <a className="project-link" href={project.github} target="_blank" rel="noreferrer">
-                        <GithubIcon />
-                        {t.projects.code}
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </article>
-            </Reveal>
+          {all.map((project, i) => (
+            <ProjectCard key={project.name} project={project} delay={(i % 3) * 100} t={t} />
           ))}
         </div>
       </div>

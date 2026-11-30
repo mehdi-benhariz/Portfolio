@@ -3,6 +3,7 @@ import { useGSAP } from "@gsap/react";
 import { gsap, ScrollTrigger } from "./lib/gsap";
 
 import { LanguageProvider } from "./i18n/LanguageContext";
+import AuditBanner from "./components/AuditBanner";
 import Nav from "./sections/Nav";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
@@ -81,6 +82,7 @@ const App = () => {
         <div className="cine-orb cine-orb--b" aria-hidden="true" />
         <div className="cine-orb cine-orb--c" aria-hidden="true" />
 
+        <AuditBanner />
         <Nav />
         <main>
           <Hero />

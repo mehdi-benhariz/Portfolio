@@ -16,22 +16,27 @@ export const translations = {
       greeting: "Hi there, I'm",
       name: "Mehdi Ben Hariz.",
       bio:
-        "I turn ideas into production systems — clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
+        "I turn ideas into production systems: clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
       ctaWork: "Explore my work",
       ctaContact: "Get in touch",
+      ctaAudit: "For engineering leaders: 7-day AI Team Audit",
       trackRecord: "Track record",
       scroll: "Scroll",
       stats: [
         { strong: "Various freelance projects", soft: "Development · Implementation · Consulting" },
         { strong: "Backend / AI Engineer", soft: "CI-HUB · backend & AI projects" },
         { strong: "Backend / DevOps Engineer", soft: "C4SAM · DevSecOps tools integration" },
-        { strong: "International experience", soft: "Tunisia · France · USA (UW-Stout scholar)" },
+        {
+          strong: "International experience",
+          soft: "France, USA (UW-Stout scholar), remote teams in Germany and Austria",
+        },
       ],
     },
     about: {
       eyebrow: "What I do",
       title: "What I do.",
-      lead: "A software engineer passionate about solving real-world problems and building efficient solutions.",
+      lead:
+        "I am a backend and AI engineer. I build backends, CI/CD pipelines, and AI integrations, including an MCP connector for enterprise AI at CI HUB. I also help engineering teams get one way of working with AI tools through a 7-day AI Engineering Team Audit. Remote across the EU, CET hours.",
       points: [
         "Lead the development of a product from scratch to production",
         "Implement DevOps practices and pipelines to automate tasks",
@@ -97,19 +102,24 @@ export const translations = {
         "Je transforme les idées en systèmes de production — des backends propres, des pipelines fluides et une touche d'IA. Du premier commit au déploiement final, je construis des logiciels qui tournent.",
       ctaWork: "Découvrir mes projets",
       ctaContact: "Me contacter",
+      ctaAudit: "Pour les leaders tech : audit équipe IA (7 jours)",
       trackRecord: "Palmarès",
       scroll: "Défiler",
       stats: [
         { strong: "Divers projets freelance", soft: "Développement · Implémentation · Conseil" },
         { strong: "Ingénieur Backend / IA", soft: "CI-HUB · projets backend & IA" },
         { strong: "Ingénieur Backend / DevOps", soft: "C4SAM · intégration d'outils DevSecOps" },
-        { strong: "Expérience internationale", soft: "Tunisie · France · USA (boursier UW-Stout)" },
+        {
+          strong: "Expérience internationale",
+          soft: "France, USA (boursier UW-Stout), équipes à distance en Allemagne et en Autriche",
+        },
       ],
     },
     about: {
       eyebrow: "Ce que je fais",
       title: "Ce que je fais.",
-      lead: "Ingénieur logiciel passionné par la résolution de problèmes concrets et la création de solutions efficaces.",
+      lead:
+        "Ingénieur backend et IA. Je construis des backends, des pipelines CI/CD et des intégrations IA, dont un connecteur MCP pour l'IA d'entreprise chez CI HUB. J'aide aussi les équipes à adopter une même façon de travailler avec l'IA via un audit d'équipe de 7 jours. À distance dans l'UE, fuseau CET.",
       points: [
         "Piloter le développement d'un produit de zéro jusqu'à la production",
         "Mettre en place des pratiques et pipelines DevOps pour automatiser les tâches",
@@ -175,19 +185,24 @@ export const translations = {
         "أحوّل الأفكار إلى أنظمة جاهزة للإنتاج — باك إند نظيف، وخطوط نشر سلسة، ولمسة من الذكاء الاصطناعي. من أول سطر برمجي إلى الإطلاق النهائي، أبني برمجيات تُنجَز وتُسلَّم.",
       ctaWork: "استكشف أعمالي",
       ctaContact: "تواصل معي",
+      ctaAudit: "لقادة الهندسة: تدقيق فريق الذكاء الاصطناعي (7 أيام)",
       trackRecord: "سجل الإنجازات",
       scroll: "مرّر",
       stats: [
         { strong: "مشاريع مستقلة متنوعة", soft: "تطوير · تنفيذ · استشارات" },
         { strong: "مهندس باك-إند / ذكاء اصطناعي", soft: "CI-HUB · مشاريع باك-إند وذكاء اصطناعي" },
         { strong: "مهندس باك-إند / DevOps", soft: "C4SAM · تكامل أدوات DevSecOps" },
-        { strong: "خبرة دولية", soft: "تونس · فرنسا · الولايات المتحدة (حامل منحة UW-Stout)" },
+        {
+          strong: "خبرة دولية",
+          soft: "فرنسا، الولايات المتحدة (منحة UW-Stout)، فرق عن بُعد في ألمانيا والنمسا",
+        },
       ],
     },
     about: {
       eyebrow: "ما أقوم به",
       title: "ما أقوم به.",
-      lead: "مهندس برمجيات شغوف بحل المشكلات الواقعية وبناء حلول فعّالة.",
+      lead:
+        "مهندس باك إند وذكاء اصطناعي. أبني أنظمة خلفية وخطوط CI/CD وتكاملات ذكاء اصطناعي، منها موصل MCP للمؤسسات في CI HUB. أساعد فرق الهندسة أيضاً على اعتماد طريقة عمل واحدة مع أدوات الذكاء الاصطناعي عبر تدقيق لمدة 7 أيام. عن بُعد في أوروبا، بتوقيت CET.",
       points: [
         "قيادة تطوير المنتج من الصفر حتى الإنتاج",
         "تطبيق ممارسات DevOps وبناء خطوط أتمتة للمهام",

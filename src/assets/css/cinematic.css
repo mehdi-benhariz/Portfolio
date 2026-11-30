@@ -575,6 +575,29 @@ a {
   transform-origin: right center;
 }
 
+/* ---------- Audit offer banner ---------- */
+
+.audit-top-banner {
+  display: block;
+  position: relative;
+  z-index: 45;
+  padding: 0.65rem 1.25rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: rgba(230, 236, 245, 0.92);
+  text-decoration: none;
+  background: linear-gradient(90deg, rgba(14, 116, 144, 0.35), rgba(59, 130, 246, 0.22), rgba(14, 116, 144, 0.35));
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  transition: background 0.25s ease, color 0.2s ease;
+}
+
+.audit-top-banner:hover {
+  color: #fff;
+  background: linear-gradient(90deg, rgba(14, 116, 144, 0.5), rgba(59, 130, 246, 0.35), rgba(14, 116, 144, 0.5));
+}
+
 /* ---------- Navbar — floating glass capsule ---------- */
 
 .cine-nav {
@@ -1321,6 +1344,31 @@ a {
   flex-direction: column;
   gap: var(--space-3);
   flex: 1;
+}
+
+.project-badge {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(147, 197, 253, 0.95);
+}
+
+.project-thumb--logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.project-thumb--logo img {
+  max-height: 48px;
+  width: auto;
+  object-fit: contain;
 }
 
 .project-name {

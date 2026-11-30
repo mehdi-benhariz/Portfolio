@@ -2,6 +2,7 @@ import React, { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap, SplitText } from "../lib/gsap";
 import { useLanguage } from "../i18n/LanguageContext";
+import { auditOffer } from "../portfolio";
 
 const chips = ["Node.js", "NestJS", "Python", "Django", ".NET", "React", "Docker", "Kubernetes", "Azure"];
 
@@ -169,6 +170,14 @@ const Hero = () => {
               </a>
               <a className="cine-btn-dark" href="#contact">
                 {t.hero.ctaContact}
+              </a>
+              <a
+                className="cine-btn-dark hero-cta-audit"
+                href={auditOffer.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.hero.ctaAudit}
               </a>
             </div>
 

@@ -11,11 +11,8 @@ import c4sam from "./assets/img/icons/common/C4SAM.png";
 import dassault from "./assets/img/icons/common/3ds.png";
 import cihub from "./assets/img/icons/common/cihub.png";
 //import project previews
-import memeGenerator from "./assets/img/previews/meme_generator_preview.png";
 import booky from "./assets/img/previews/booky_preview.png";
-import chkoba from "./assets/img/previews/chkoba_preview.png";
 import themaze from "./assets/img/previews/the_maze_preview.jpg";
-import studyBuddy from "./assets/img/previews/study_buddy_preview.png";
 import gitopsdemo from "./assets/img/previews/gitops_demo_preview_2.svg";
 // import terraform from "./assets/img/previews/terraform_preview.webp";
 import terraform from "./assets/img/previews/terraform.svg";
@@ -25,7 +22,7 @@ export const greetings = {
   name: "Mehdi Ben Hariz",
   title: "Hi there, I'm Mehdi",
   description:
-    "I turn ideas into production systems — clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
+    "I turn ideas into production systems: clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
   resumeLink: "_Resume_Mehdi_Ben_Hariz.pdf",
 };
 
@@ -160,27 +157,12 @@ export const skillsSection = {
   ],
 };
 
-export const SkillBars = [
+export const workHighlights = [
   {
-    Stack: "Backend",
-    progressPercentage: "90",
+    name: "AI-powered MCP connector for enterprise integrations (CI HUB)",
+    companylogo: cihub,
+    badge: "Work highlight",
   },
-  {
-    Stack: "DevOps",
-    progressPercentage: "60",
-  },
-  {
-    Stack: "AI/ML",
-    progressPercentage: "50",
-  },
-  // {
-  //   Stack: "Frontend", //Insert stack or technology you have experience in
-  //   progressPercentage: "78", //Insert relative proficiency in percentage
-  // },
-  // {
-  //   Stack: "Mobile",
-  //   progressPercentage: "50",
-  // },
 ];
 
 export const educationInfo = [
@@ -303,44 +285,21 @@ export const projects = [
     name: "GitOps Demo",
     github: "https://github.com/mehdi-benhariz/demo-gitops",
     preview: gitopsdemo,
-    link: "https://projects.mehdibenhariz.dev/project/2"
-  },
-  {
-    name: "Chkobba -  Card game",
-    link: "https://chkoba.mehdibenhariz.dev/",
-    github: "https://github.com/mehdi-benhariz/Chkoba",
-    preview: chkoba,
-
+    link: "https://projects.mehdibenhariz.dev/project/2",
+    badge: "Personal project",
   },
   {
     name: "Terraform Dev Environment",
     link: "https://github.com/mehdi-benhariz/dev-env-tarraform",
     github: "https://github.com/mehdi-benhariz/dev-env-tarraform",
     preview: terraform,
-
+    badge: "Personal project",
   },
-  {
-    name: "Meme generator",
-    // github: "https://github.com/mehdi-benhariz/meme-generator",
-    link: "https://study-bud.mehdibenhariz.dev/",
-    preview: memeGenerator,
-  },
-  // {
-  //   name: "Ecommerce plateform ",
-  //   github: "https://github.com/mehdi-benhariz",
-  //   preview: "",
-  // },
   {
     name: "Booky",
     github: "https://github.com/mehdi-benhariz/Booky",
     link: "https://booky-smoky.vercel.app/",
     preview: booky,
-  },
-  {
-    name: "AI studdy Buddy",
-    // github: "https://github.com/mehdi-benhariz/meme-generator",
-    link: "https://study-bud.mehdibenhariz.dev/",
-    preview: studyBuddy,
   },
   // {
   //   name: "covid tracker",
