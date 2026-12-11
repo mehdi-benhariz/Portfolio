@@ -1,14 +1,12 @@
 // import emoji from "react-easy-emoji";
 
 import microsoft from "./assets/img/icons/common/microsoft.png";
-import cyberTrace from "./assets/img/icons/common/cyberTrace.png";
 import ARSII from "./assets/img/icons/common/arsii.png";
 import capgemini from "./assets/img/icons/common/capgemini.png";
 import proxym from "./assets/img/icons/common/proxym.png";
 import uwstout from "./assets/img/icons/common/uwstout.png";
 import astrolab from "./assets/img/icons/common/astrolab.png";
 import c4sam from "./assets/img/icons/common/C4SAM.png";
-import dassault from "./assets/img/icons/common/3ds.png";
 import cihub from "./assets/img/icons/common/cihub.png";
 //import project previews
 import booky from "./assets/img/previews/booky_preview.png";
@@ -22,7 +20,7 @@ export const greetings = {
   name: "Mehdi Ben Hariz",
   title: "Hi there, I'm Mehdi",
   description:
-    "I turn ideas into production systems: clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
+    "Backend-focused full stack engineer with 4+ years across Python, Node.js, DevOps, and AI/MCP integration — building scalable backends and AI-powered features for startups and enterprise.",
   resumeLink: "_Resume_Mehdi_Ben_Hariz.pdf",
 };
 
@@ -47,11 +45,11 @@ export const socialLinks = {
 export const skillsSection = {
   title: "What I do",
   subTitle:
-    "A software engineer passionate with solving real-world problem and building efficient solution",
+    "Backend-focused full stack engineer delivering scalable systems and AI-powered features",
   skills: [
-    "⚡ Lead the development of a product from the scratch to the production",
-    "⚡ Implement DevOps practices and pipelines to automate tasks ",
-    "⚡ Integrate AI modules to enhance user experience and optimize processes",
+    "⚡ Build scalable backend services with Python, Node.js, and NestJS",
+    "⚡ Ship reliable releases with Docker, GitLab CI/CD, and Azure",
+    "⚡ Integrate LLMs, RAG, and MCP connectors into production workflows",
   ],
   //icon source is ,fontawesome
   softwareSkills: [
@@ -76,19 +74,6 @@ export const skillsSection = {
       fontAwesomeClassname: "logos:python",
     },
     {
-      skillName: "java",
-      fontAwesomeClassname: "logos:java",
-
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "vscode-icons:file-type-reactjs",
-    },
-    // {
-    //   skillName: "flutter",
-    //   fontAwesomeClassname: "logos:flutter",
-    // },
-    {
       skillName: "nodejs",
       fontAwesomeClassname: "logos:nodejs-icon",
     },
@@ -101,16 +86,8 @@ export const skillsSection = {
       fontAwesomeClassname: "logos:nestjs",
     },
     {
-      skillName: "dotnet",
-      fontAwesomeClassname: "logos:dotnet",
-    },
-    {
       skillName: "django",
       fontAwesomeClassname: "logos:django",
-    },
-    {
-      skillName: "mysql",
-      fontAwesomeClassname: "vscode-icons:file-type-mysql",
     },
     {
       skillName: "postgresql",
@@ -122,44 +99,27 @@ export const skillsSection = {
       fontAwesomeClassname: "logos:mongodb",
     },
     {
-      skillName: "C",
-      fontAwesomeClassname: "logos:c",
+      skillName: "docker",
+      fontAwesomeClassname: "logos:docker-icon",
     },
     {
-      skillName: "CPP",
-      fontAwesomeClassname: "logos:c-plusplus",
+      skillName: "gitlab",
+      fontAwesomeClassname: "logos:gitlab",
     },
-    // {
-    //   skillName: "java",
-    //   fontAwesomeClassname: "logos:java",
-    // },
     {
-      skillName: "kubernetes",
-      fontAwesomeClassname: "logos:kubernetes",
+      skillName: "azure",
+      fontAwesomeClassname: "logos:azure-icon",
     },
     {
       skillName: "git",
       fontAwesomeClassname: "logos:git-icon",
     },
-    {
-      skillName: "linux",
-      fontAwesomeClassname: "logos:linux-tux",
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "logos:docker-icon",
-    },
-    {
-      skillName: 'azure',
-      fontAwesomeClassname: 'logos:azure-icon',
-
-    }
   ],
 };
 
 export const workHighlights = [
   {
-    name: "AI-powered MCP connector for enterprise integrations (CI HUB)",
+    name: "AI-powered MCP connector and payment portal (CI-HUB)",
     companylogo: cihub,
     badge: "Work highlight",
   },
@@ -167,26 +127,21 @@ export const workHighlights = [
 
 export const educationInfo = [
   {
-    schoolName: "ISSATsousse",
-    subHeader: "Integrated Preparatory Cycle",
-    duration: "September 2019 - June 2021",
-    desc: "Studied Subjects in Maths, Physics and Computer Science.",
-    descBullets: ["I was a Valdectorian of my promotion"],
+    schoolName: "ISSATso, Sousse, Tunisia",
+    subHeader: "National Software Engineering Diploma",
+    duration: "September 2019 – 2025",
+    desc: "Software engineering degree program.",
+    descBullets: ["Ranked 1st in major, 2021"],
   },
   {
-    schoolName: "UW-Stout - USA",
-    subHeader: "Computer Science degree",
-    duration: "September 2022 - Mai 2023",
-    desc:
-    "1 year as an Exchange Student as part of international Scholarship program.",
-    descBullets: ["Chosen with 32 other students from 10k candidats"],
-  },
-  {
-    schoolName: "ISSATsousse",
-    subHeader: "Software Engineering degree",
-    duration: "September 2021 - Jully 2025",
-    desc: "Studied Software Engineering.",
-    descBullets: [],
+    schoolName: "University of Wisconsin-Stout, USA",
+    subHeader: "Exchange Year in Computer Science",
+    duration: "September 2022 – May 2023",
+    desc: "Exchange year as part of an international scholarship program.",
+    descBullets: [
+      "UGrad Scholarship recipient for academic excellence",
+      "Developed cross-cultural collaboration skills",
+    ],
   },
 ];
 
@@ -223,55 +178,47 @@ export const internships = [
 
 export const communityExperience = [
   {
-    role: "President",
-    company: "Microsoft Issatso Club",
+    role: "Gold Microsoft Learn Student Ambassador (MLSA)",
+    company: "Microsoft",
     companylogo: microsoft,
-    date: "December 2019 – April 2022",
-    desc: "Led and grew the club across multiple roles and responsibilities. Active member since the club's founding in 2019.",
+    date: "",
+    desc:
+      "Selected as part of a global community of campus leaders, mentoring students and driving tech community engagement.",
   },
   {
-    role: "Dev Team Member",
-    company: "CyberTrace Club",
-    companylogo: cyberTrace,
-    date: "July 2021 – April 2022",
-    desc: "Participated in the development of a web application for the club as a backend developer.",
+    role: "Co-founder",
+    company: "Tunisia Dev Days",
+    companylogo: astrolab,
+    date: "",
+    desc: "Community event connecting tech enthusiasts across Tunisia.",
   },
 ];
 
 export const experience = [
   {
+    role: "AI & Backend Engineer",
+    company: "CI-HUB",
+    companylogo: cihub,
+    date: "January 2026 – Present",
+    desc:
+      "Built an AI-powered MCP connector for enterprise AI integrations and developed a payment portal for company products and subscriptions. Potsdam, Germany.",
+  },
+  {
+    role: "Backend & DevOps Developer",
+    company: "C4SAM",
+    companylogo: c4sam,
+    date: "July 2024 – January 2026",
+    desc:
+      "Developed scalable Django backend services, optimized GitLab CI/CD pipelines for deployment reliability, and implemented AI-powered features to automate business workflows. Vienna, Austria.",
+  },
+  {
     role: "Backend Developer",
     company: "Astrolab Agency",
     companylogo: astrolab,
-    date: "June 2023 – April 2024",
+    date: "June 2022 – April 2024",
     desc:
-      "I am participating in the lifecycle of developing Software solutions using Nestjs.",
+      "Developed RESTful APIs with Node.js, NestJS, and Express for a large-scale Qatari government project, using MongoDB and PostgreSQL for secure, scalable services. Sousse, Tunisia.",
   },
-  {
-    role: "Software   & Data science Engineer Intern",
-    company: "Dassault Systèmes",
-    companylogo: dassault,
-    date: "February 2025 – July 2025",
-    desc:
-    "I am responsible for implementing a solution for log ingestion and analysis using Java , Python and Grafana .",
-  },
-  
-    {
-      role: "Backend / DevOps Engineer (Consultant)",
-      company: "C4SAM",
-      companylogo: c4sam,
-      date: "July 2024 – January 2026",
-      desc:
-        "I am responsible for implementing and maintaining a product for DevSecOps tools integration",
-    } ,
-    {
-      role: "Backend / AI Engineer",
-      company: "CI-HUB",
-      companylogo: cihub,
-      date: "January 2026 – Present",
-      desc:
-        "I am responsible for implementing and maintaining the backend and AI projects for the company",
-    } ,
 ];
 
 export const projects = [

@@ -4,7 +4,7 @@ import { gsap, SplitText } from "../lib/gsap";
 import { useLanguage } from "../i18n/LanguageContext";
 import { auditOffer } from "../portfolio";
 
-const chips = ["Node.js", "NestJS", "Python", "Django", ".NET", "React", "Docker", "Kubernetes", "Azure"];
+const chips = ["Python", "TypeScript", "Node.js", "NestJS", "Django", "PostgreSQL", "Docker", "Azure", "MCP"];
 
 const Hero = () => {
   const ref = useRef(null);

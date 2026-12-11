@@ -16,7 +16,7 @@ export const translations = {
       greeting: "Hi there, I'm",
       name: "Mehdi Ben Hariz.",
       bio:
-        "I turn ideas into production systems: clean backends, smooth pipelines, and a touch of AI magic. From first commit to final deploy, I build software that ships.",
+        "Backend-focused full stack engineer with 4+ years across Python, Node.js, DevOps, and AI/MCP integration — building scalable backends and AI-powered features for startups and enterprise.",
       ctaWork: "Explore my work",
       ctaContact: "Get in touch",
       ctaAudit: "For engineering leaders: 7-day AI Team Audit",
@@ -24,8 +24,8 @@ export const translations = {
       scroll: "Scroll",
       stats: [
         { strong: "Various freelance projects", soft: "Development · Implementation · Consulting" },
-        { strong: "Backend / AI Engineer", soft: "CI-HUB · backend & AI projects" },
-        { strong: "Backend / DevOps Engineer", soft: "C4SAM · DevSecOps tools integration" },
+        { strong: "AI & Backend Engineer", soft: "CI-HUB · MCP connector & payment portal" },
+        { strong: "Backend & DevOps Developer", soft: "C4SAM · Django services & GitLab CI/CD" },
         {
           strong: "International experience",
           soft: "France, USA (UW-Stout scholar), remote teams in Germany and Austria",
@@ -36,11 +36,11 @@ export const translations = {
       eyebrow: "What I do",
       title: "What I do.",
       lead:
-        "I am a backend and AI engineer. I build backends, CI/CD pipelines, and AI integrations, including an MCP connector for enterprise AI at CI HUB. I also help engineering teams get one way of working with AI tools through a 7-day AI Engineering Team Audit. Remote across the EU, CET hours.",
+        "Backend-focused full stack engineer with 4+ years in Python, Node.js, DevOps, and AI/MCP integration. I build scalable backends and AI-powered features — including an enterprise MCP connector at CI-HUB — and run fixed-scope AI Engineering Team Audits for EU product teams. Remote across the EU, CET hours.",
       points: [
-        "Lead the development of a product from scratch to production",
-        "Implement DevOps practices and pipelines to automate tasks",
-        "Integrate AI modules to enhance user experience and optimize processes",
+        "Build scalable backend services with Python, Node.js, and NestJS",
+        "Ship reliable releases with Docker, GitLab CI/CD, and Azure",
+        "Integrate LLMs, RAG, and MCP connectors into production workflows",
       ],
     },
     xp: {
@@ -56,7 +56,7 @@ export const translations = {
     edu: {
       eyebrow: "Education",
       title: "My journey.",
-      lead: "From preparatory classes in Sousse to an exchange year in the USA.",
+      lead: "National software engineering diploma in Sousse and a computer science exchange year in the USA.",
     },
     projects: {
       eyebrow: "Selected work",
@@ -99,7 +99,7 @@ export const translations = {
       greeting: "Salut, moi c'est",
       name: "Mehdi Ben Hariz.",
       bio:
-        "Je transforme les idées en systèmes de production — des backends propres, des pipelines fluides et une touche d'IA. Du premier commit au déploiement final, je construis des logiciels qui tournent.",
+        "Ingénieur full stack orienté backend avec plus de 4 ans d'expérience en Python, Node.js, DevOps et intégration IA/MCP — des backends scalables et des fonctionnalités IA pour startups et entreprises.",
       ctaWork: "Découvrir mes projets",
       ctaContact: "Me contacter",
       ctaAudit: "Pour les leaders tech : audit équipe IA (7 jours)",
@@ -107,8 +107,8 @@ export const translations = {
       scroll: "Défiler",
       stats: [
         { strong: "Divers projets freelance", soft: "Développement · Implémentation · Conseil" },
-        { strong: "Ingénieur Backend / IA", soft: "CI-HUB · projets backend & IA" },
-        { strong: "Ingénieur Backend / DevOps", soft: "C4SAM · intégration d'outils DevSecOps" },
+        { strong: "Ingénieur IA & Backend", soft: "CI-HUB · connecteur MCP & portail de paiement" },
+        { strong: "Développeur Backend & DevOps", soft: "C4SAM · services Django & GitLab CI/CD" },
         {
           strong: "Expérience internationale",
           soft: "France, USA (boursier UW-Stout), équipes à distance en Allemagne et en Autriche",
@@ -119,11 +119,11 @@ export const translations = {
       eyebrow: "Ce que je fais",
       title: "Ce que je fais.",
       lead:
-        "Ingénieur backend et IA. Je construis des backends, des pipelines CI/CD et des intégrations IA, dont un connecteur MCP pour l'IA d'entreprise chez CI HUB. J'aide aussi les équipes à adopter une même façon de travailler avec l'IA via un audit d'équipe de 7 jours. À distance dans l'UE, fuseau CET.",
+        "Ingénieur full stack orienté backend avec plus de 4 ans en Python, Node.js, DevOps et intégration IA/MCP. Je construis des backends scalables et des fonctionnalités IA — dont un connecteur MCP entreprise chez CI-HUB — et je propose des audits d'équipe IA à périmètre fixe pour les équipes produit en UE. À distance dans l'UE, fuseau CET.",
       points: [
-        "Piloter le développement d'un produit de zéro jusqu'à la production",
-        "Mettre en place des pratiques et pipelines DevOps pour automatiser les tâches",
-        "Intégrer des modules d'IA pour améliorer l'expérience utilisateur et optimiser les processus",
+        "Construire des services backend scalables avec Python, Node.js et NestJS",
+        "Déployer de façon fiable avec Docker, GitLab CI/CD et Azure",
+        "Intégrer LLM, RAG et connecteurs MCP dans des workflows de production",
       ],
     },
     xp: {
@@ -139,7 +139,7 @@ export const translations = {
     edu: {
       eyebrow: "Formation",
       title: "Mon parcours.",
-      lead: "Des classes préparatoires à Sousse jusqu'à une année d'échange aux États-Unis.",
+      lead: "Diplôme national d'ingénieur logiciel à Sousse et année d'échange en informatique aux États-Unis.",
     },
     projects: {
       eyebrow: "Projets choisis",
@@ -182,7 +182,7 @@ export const translations = {
       greeting: "مرحباً، أنا",
       name: "مهدي بن حريز.",
       bio:
-        "أحوّل الأفكار إلى أنظمة جاهزة للإنتاج — باك إند نظيف، وخطوط نشر سلسة، ولمسة من الذكاء الاصطناعي. من أول سطر برمجي إلى الإطلاق النهائي، أبني برمجيات تُنجَز وتُسلَّم.",
+        "مهندس full stack متخصص في الباك-إند بخبرة تتجاوز 4 سنوات في Python وNode.js وDevOps وتكامل الذكاء الاصطناعي/MCP — أنظمة خلفية قابلة للتوسع وميزات مدعومة بالذكاء الاصطناعي للشركات الناشئة والمؤسسات.",
       ctaWork: "استكشف أعمالي",
       ctaContact: "تواصل معي",
       ctaAudit: "لقادة الهندسة: تدقيق فريق الذكاء الاصطناعي (7 أيام)",
@@ -190,8 +190,8 @@ export const translations = {
       scroll: "مرّر",
       stats: [
         { strong: "مشاريع مستقلة متنوعة", soft: "تطوير · تنفيذ · استشارات" },
-        { strong: "مهندس باك-إند / ذكاء اصطناعي", soft: "CI-HUB · مشاريع باك-إند وذكاء اصطناعي" },
-        { strong: "مهندس باك-إند / DevOps", soft: "C4SAM · تكامل أدوات DevSecOps" },
+        { strong: "مهندس ذكاء اصطناعي وباك-إند", soft: "CI-HUB · موصل MCP وبوابة دفع" },
+        { strong: "مطوّر باك-إند وDevOps", soft: "C4SAM · خدمات Django وGitLab CI/CD" },
         {
           strong: "خبرة دولية",
           soft: "فرنسا، الولايات المتحدة (منحة UW-Stout)، فرق عن بُعد في ألمانيا والنمسا",
@@ -202,11 +202,11 @@ export const translations = {
       eyebrow: "ما أقوم به",
       title: "ما أقوم به.",
       lead:
-        "مهندس باك إند وذكاء اصطناعي. أبني أنظمة خلفية وخطوط CI/CD وتكاملات ذكاء اصطناعي، منها موصل MCP للمؤسسات في CI HUB. أساعد فرق الهندسة أيضاً على اعتماد طريقة عمل واحدة مع أدوات الذكاء الاصطناعي عبر تدقيق لمدة 7 أيام. عن بُعد في أوروبا، بتوقيت CET.",
+        "مهندس full stack متخصص في الباك-إند بأكثر من 4 سنوات في Python وNode.js وDevOps وتكامل IA/MCP. أبني أنظمة خلفية قابلة للتوسع وميزات ذكاء اصطناعي — منها موصل MCP للمؤسسات في CI-HUB — وأقدّم تدقيقات فريق هندسة الذكاء الاصطناعي بمدة ونطاق محددين لفرق المنتج في أوروبا. عن بُعد في أوروبا، بتوقيت CET.",
       points: [
-        "قيادة تطوير المنتج من الصفر حتى الإنتاج",
-        "تطبيق ممارسات DevOps وبناء خطوط أتمتة للمهام",
-        "دمج وحدات الذكاء الاصطناعي لتحسين تجربة المستخدم والعمليات",
+        "بناء خدمات باك-إند قابلة للتوسع بـ Python وNode.js وNestJS",
+        "إطلاق إصدارات موثوقة عبر Docker وGitLab CI/CD وAzure",
+        "دمج نماذج LLM وRAG وموصلات MCP في سير عمل الإنتاج",
       ],
     },
     xp: {
@@ -222,7 +222,7 @@ export const translations = {
     edu: {
       eyebrow: "التعليم",
       title: "مسيرتي الدراسية.",
-      lead: "من الأقسام التحضيرية في سوسة إلى سنة تبادل في الولايات المتحدة.",
+      lead: "دبلوم وطني في هندسة البرمجيات بسوسة وسنة تبادل في علوم الحاسوب في الولايات المتحدة.",
     },
     projects: {
       eyebrow: "أعمال مختارة",
@@ -257,22 +257,25 @@ export const itemTranslations = {
   fr: {
     roles: {
       "Astrolab Agency": "Développeur Backend",
-      "Dassault Systèmes": "Ingénieur Logiciel & Data Science (Stagiaire)",
-      C4SAM: "Ingénieur Backend / DevOps (Consultant)",
-      "CI-HUB": "Ingénieur Backend / IA",
+      C4SAM: "Développeur Backend & DevOps",
+      "CI-HUB": "Ingénieur IA & Backend",
+      Microsoft: "Microsoft Learn Student Ambassador (MLSA) — Gold",
+      "Tunisia Dev Days": "Co-fondateur",
       ARSII: "Stagiaire Développement Mobile",
       Capgemini: "Assistant Consultant",
       "Proxym-group": "Stagiaire Développement Web",
       "UW-Stout": "Stagiaire de Recherche",
-      "Microsoft Issatso Club": "Président",
-      "CyberTrace Club": "Membre de l'équipe Dev",
     },
     descs: {
-      "Astrolab Agency": "Je participe au cycle de développement de solutions logicielles avec NestJS.",
-      "Dassault Systèmes":
-        "Responsable de la mise en place d'une solution d'ingestion et d'analyse de logs avec Java, Python et Grafana.",
-      C4SAM: "Responsable de l'implémentation et de la maintenance d'un produit d'intégration d'outils DevSecOps.",
-      "CI-HUB": "Responsable du développement et de la maintenance des projets backend et IA de l'entreprise.",
+      "Astrolab Agency":
+        "Développement d'API REST avec Node.js, NestJS et Express pour un grand projet gouvernemental qatari, avec MongoDB et PostgreSQL. Sousse, Tunisie.",
+      C4SAM:
+        "Services backend Django scalables, optimisation des pipelines GitLab CI/CD et fonctionnalités IA pour automatiser les workflows métier. Vienne, Autriche.",
+      "CI-HUB":
+        "Connecteur MCP alimenté par l'IA pour intégrations entreprise et portail de paiement pour produits et abonnements. Potsdam, Allemagne.",
+      Microsoft:
+        "Membre d'une communauté mondiale de leaders campus, mentorat étudiant et animation de la communauté tech.",
+      "Tunisia Dev Days": "Événement communautaire reliant les passionnés de tech à travers la Tunisie.",
       ARSII: "Participation à la conception, au prototypage, à l'implémentation et au déploiement d'une application mobile multiplateforme.",
       Capgemini:
         "Membre du programme de la communauté des architectes. Découverte et test d'outils DevOps sous la supervision d'un architecte de l'entreprise.",
@@ -280,25 +283,20 @@ export const itemTranslations = {
         "Implémentation du concept maker-checker dans une application web pour les services financiers avec .NET et React.",
       "UW-Stout":
         "Travail sur les bases de données NoSQL, comparaison de différents cas d'usage, avec présentation des résultats au Research Day.",
-      "Microsoft Issatso Club":
-        "Direction et développement du club à travers plusieurs rôles et responsabilités. Membre actif depuis la fondation du club en 2019.",
-      "CyberTrace Club": "Participation au développement d'une application web pour le club en tant que développeur backend.",
     },
     edu: {
-      "Integrated Preparatory Cycle": {
-        subHeader: "Cycle Préparatoire Intégré",
-        desc: "Mathématiques, physique et informatique.",
-        bullets: ["Major de promotion"],
+      "National Software Engineering Diploma": {
+        subHeader: "Diplôme National d'Ingénieur en Génie Logiciel",
+        desc: "Formation en génie logiciel.",
+        bullets: ["Major de promotion en 2021"],
       },
-      "Software Engineering degree": {
-        subHeader: "Diplôme d'Ingénieur en Génie Logiciel",
-        desc: "Études en génie logiciel.",
-        bullets: [],
-      },
-      "Computer Science degree": {
-        subHeader: "Informatique (année d'échange)",
-        desc: "Une année en tant qu'étudiant d'échange dans le cadre d'un programme de bourse internationale.",
-        bullets: ["Sélectionné avec 32 autres étudiants parmi 10 000 candidats"],
+      "Exchange Year in Computer Science": {
+        subHeader: "Année d'échange en informatique",
+        desc: "Année d'échange dans le cadre d'un programme de bourse internationale.",
+        bullets: [
+          "Boursier UGrad pour l'excellence académique",
+          "Renforcement des compétences de collaboration interculturelle",
+        ],
       },
     },
   },
@@ -306,43 +304,42 @@ export const itemTranslations = {
   ar: {
     roles: {
       "Astrolab Agency": "مطوّر باك-إند",
-      "Dassault Systèmes": "متدرب هندسة برمجيات وعلوم بيانات",
-      C4SAM: "مهندس باك-إند / DevOps (استشاري)",
-      "CI-HUB": "مهندس باك-إند / ذكاء اصطناعي",
+      C4SAM: "مطوّر باك-إند وDevOps",
+      "CI-HUB": "مهندس ذكاء اصطناعي وباك-إند",
+      Microsoft: "سفير Microsoft Learn للطلاب (MLSA) — ذهبي",
+      "Tunisia Dev Days": "مؤسس مشارك",
       ARSII: "متدرب تطبيقات الجوال",
       Capgemini: "مساعد استشاري",
       "Proxym-group": "متدرب تطوير ويب",
       "UW-Stout": "متدرب بحث علمي",
-      "Microsoft Issatso Club": "رئيس النادي",
-      "CyberTrace Club": "عضو فريق التطوير",
     },
     descs: {
-      "Astrolab Agency": "أشارك في دورة تطوير حلول برمجية باستخدام NestJS.",
-      "Dassault Systèmes": "مسؤول عن تنفيذ حل لاستيعاب السجلات وتحليلها باستخدام Java وPython وGrafana.",
-      C4SAM: "مسؤول عن تطوير وصيانة منتج لتكامل أدوات DevSecOps.",
-      "CI-HUB": "مسؤول عن تطوير وصيانة مشاريع الباك-إند والذكاء الاصطناعي للشركة.",
+      "Astrolab Agency":
+        "تطوير واجهات REST بـ Node.js وNestJS وExpress لمشروع حكومي قطري كبير، مع MongoDB وPostgreSQL. سوسة، تونس.",
+      C4SAM:
+        "خدمات Django قابلة للتوسع، تحسين خطوط GitLab CI/CD وميزات ذكاء اصطناعي لأتمتة سير العمل. فيينا، النمسا.",
+      "CI-HUB":
+        "موصل MCP مدعوم بالذكاء الاصطناعي لتكاملات المؤسسات وبوابة دفع للمنتجات والاشتراكات. بوتسدام، ألمانيا.",
+      Microsoft: "ضمن مجتمع عالمي من قادة الحرم الجامعي، إرشاد الطلاب وتحفيز المجتمع التقني.",
+      "Tunisia Dev Days": "فعالية مجتمعية تربط عشاق التقنية في تونس.",
       ARSII: "شاركت في تصميم ونمذجة وتنفيذ ونشر تطبيق جوال متعدد المنصات.",
       Capgemini: "ضمن برنامج مجتمع المهندسين المعماريين، تعلّمت واختبرت أدوات DevOps بإشراف مهندس معماري في الشركة.",
       "Proxym-group": "نفّذت مفهوم maker-checker في تطبيق ويب مخصص للخدمات المالية باستخدام ‎.NET وReact.",
       "UW-Stout": "عملت مع مشرفي على قواعد بيانات NoSQL ومقارنة حالات استخدام مختلفة، وقدّمت النتائج في يوم البحث العلمي.",
-      "Microsoft Issatso Club": "قدت النادي وطوّرته عبر أدوار ومسؤوليات متعددة، وعضو نشط منذ تأسيسه في 2019.",
-      "CyberTrace Club": "شاركت في تطوير تطبيق ويب للنادي كمطوّر باك-إند.",
     },
     edu: {
-      "Integrated Preparatory Cycle": {
-        subHeader: "المرحلة التحضيرية المندمجة",
-        desc: "درست مواد في الرياضيات والفيزياء وعلوم الحاسوب.",
-        bullets: ["الأول على دفعتي"],
+      "National Software Engineering Diploma": {
+        subHeader: "الدبلوم الوطني في هندسة البرمجيات",
+        desc: "برنامج هندسة برمجيات.",
+        bullets: ["الأول على التخصص عام 2021"],
       },
-      "Software Engineering degree": {
-        subHeader: "شهادة هندسة البرمجيات",
-        desc: "درست هندسة البرمجيات.",
-        bullets: [],
-      },
-      "Computer Science degree": {
-        subHeader: "علوم الحاسوب (سنة تبادل)",
-        desc: "سنة كطالب تبادل ضمن برنامج منحة دولية.",
-        bullets: ["اختير مع 32 طالبًا من بين 10 آلاف مرشح"],
+      "Exchange Year in Computer Science": {
+        subHeader: "سنة تبادل في علوم الحاسوب",
+        desc: "سنة تبادل ضمن برنامج منحة دولية.",
+        bullets: [
+          "حاصل على منحة UGrad للتميز الأكاديمي",
+          "تعزيز مهارات التعاون بين الثقافات",
+        ],
       },
     },
   },
