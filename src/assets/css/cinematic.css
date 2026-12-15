@@ -602,7 +602,7 @@ a {
 
 .cine-nav {
   position: fixed;
-  top: 0;
+  top: var(--audit-banner-offset, 2.75rem);
   left: 0;
   right: 0;
   z-index: 50;

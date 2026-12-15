@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useLayoutEffect, useState } from "react";
 import { greetings } from "../portfolio";
 import { useLanguage, LANGUAGES } from "../i18n/LanguageContext";
 
@@ -16,11 +16,21 @@ const Nav = () => {
     { label: t.nav.contact, href: "#contact" },
   ];
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+  useLayoutEffect(() => {
+    const banner = document.querySelector(".audit-top-banner");
+    const sync = () => {
+      const height = banner?.offsetHeight ?? 0;
+      const offset = Math.max(0, height - window.scrollY);
+      document.documentElement.style.setProperty("--audit-banner-offset", `${offset}px`);
+      setScrolled(window.scrollY > 12);
+    };
+    sync();
+    window.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    return () => {
+      window.removeEventListener("scroll", sync);
+      window.removeEventListener("resize", sync);
+    };
   }, []);
 
   // Close mobile menu on resize to desktop to avoid stuck overlay
